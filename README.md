@@ -19,6 +19,3 @@ Finance Advisor is a web application developed using Flutter and Firebase to hel
 ## ▶️ How to Run
 flutter pub get
 flutter run
-
-## 👩‍💻 Author
-Parvathy A
